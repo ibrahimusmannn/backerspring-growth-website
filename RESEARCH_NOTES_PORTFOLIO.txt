@@ -1,29 +1,26 @@
 BACKERSPRING GROWTH WEBSITE REVISION NOTES
 Date: 19 December 2026
 
-Portfolio research
-- Expanded the portfolio to 40 entries across Kickstarter, Indiegogo, Seed&Spark, GoGetFunding, Thundafund and GoFundMe.
-- Included varied project areas: technology, product design, games, film, documentary, education, fashion, music, community development, public space, family support and animal welfare.
-- Added an explanatory project summary, practical creator takeaway, result label and source link to each entry.
-- Funding outcomes are stated only where a public source surfaced a figure or a clear funded/green-lit status. Live fundraising totals are identified as time-sensitive.
-- These examples are independent public campaigns and are not BackerSpring Growth client campaigns.
+Copy and SEO update
+- Removed the numeral-led portfolio heading and replaced it with a search-friendly, reader-focused headline.
+- Removed the two long explanatory paragraphs requested for removal.
+- Added natural search language around crowdfunding campaigns, crowdfunding marketing, fundraising, backers, donations, reward-based crowdfunding, Kickstarter, Indiegogo and the other supported platforms.
+- Strengthened the portfolio call to action with clear, natural wording about helping creators bring ideas to life, reach potential backers and work toward a funding goal.
+- Updated homepage and services metadata and introductory copy to include relevant search terms naturally.
 
-Important visual limitation
-- Only two cards currently use campaign-specific image URLs verified from the earlier website package (Peak Design Roller Pro and Flow Hive).
-- The remaining cards use a branded typographic artwork tile. These are not original campaign images and must not be presented as such.
-- Before the website is described as fully final, replace these tiles with the original campaign image/video thumbnails, using assets from the original campaign pages or approved press kits. This is necessary to satisfy the original request for real campaign visuals.
+Portfolio accuracy and visual research status
+- The portfolio contains 40 cards, but it is not yet approved as a final public case-study portfolio.
+- Do not describe public campaigns as campaigns managed by BackerSpring Growth unless the company can substantiate that relationship and has permission to use the campaign as a client case study.
+- Existing research notes identify that many cards still use typographic placeholder artwork rather than original campaign visuals.
+- Several entries still require individual campaign URL verification; in particular, generic Indiegogo homepage links and shared GoGetFunding article links should be replaced with individual campaign pages or removed.
+- Before final publication, verify every campaign page, funding result, original image/video, usage permissions and source link. Do not hotlink campaign media without checking its terms or obtaining permission where required.
 
-Important link limitation
-- Some entries link to an official platform or organizer case-study page rather than a unique campaign page because the original page URL was not confirmed in the available research. This is stated in the portfolio introduction and source notes.
-- Recheck each destination before publishing, especially GoGetFunding case-study links and the Thundafund campaign archive links.
-
-Site copy
-- About Us now identifies all six platforms supported.
-- Homepage now includes FAQs.
-- Existing Services, How We Work and Contact copy retained and checked for consistency with custom quoting and separate advertising spend.
-- Contact email remains hello@backerspringgrowth.com with mailto links.
-- Existing Worker, D1 schema, admin page, brand assets and Cloudflare configuration files preserved.
+Recommended public portfolio positioning
+- Present third-party examples as campaign inspiration, campaign spotlights or public campaign examples.
+- Explain that BackerSpring Growth provides campaign strategy, page preparation, audience development, backer outreach and marketing support to help clients work toward their funding goals.
+- Add verified BackerSpring client case studies separately when actual managed campaigns and client approvals are available.
 
 Deployment note
-- This is a website source package. It has not been deployed to the user's Cloudflare Worker from this environment.
-- Email notification delivery, live enquiry submission and admin login must still be tested in the deployed Cloudflare environment.
+- This package contains source copy and SEO updates only. It has not been deployed to the user's Cloudflare Worker from this environment.
+- The portfolio's original campaign image/video research and verification are still outstanding. Do not treat this as the final media-complete package.
+- Existing Worker, D1 schema, admin page, branding assets and Cloudflare configuration files are preserved.

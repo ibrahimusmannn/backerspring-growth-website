@@ -1,0 +1,14 @@
+
+
+MEDIA AND PLATFORM UPDATE (19 DEC 2026)
+Selected campaign visuals/videos embedded in portfolio.html (not every one of the 40 cards):
+- Pebble Time: product image from Christian Science Monitor coverage; campaign video from Pebble's YouTube channel. Campaign result verified on Kickstarter: $20,338,986 from 78,471 backers. https://www.kickstarter.com/projects/getpebble/pebble-time-awesome-smartwatch-no-compromises ; https://www.youtube.com/watch?v=h9OvaJw2snk
+- Exploding Kittens: campaign artwork image from Fox News coverage; original campaign page linked in card.
+- The Veronica Mars Movie Project: Kickstarter campaign screenshot image from Business Insider coverage; original campaign page linked in card.
+- Flow Hive: original Indiegogo campaign image URL; original campaign page linked in card.
+- Greatest Treasure in the World and I Love Bed Stuy: Seed&Spark campaign image assets. Outcomes are listed on Seed&Spark success page: $268,940 and $44,079 respectively. https://seedandspark.com/success
+- Help Ernestine Finish High School: GoGetFunding article campaign image; GoGetFunding says the campaign reached 100% of its goal. https://gogetfunding.com/blog/8-successful-gogetfunding-campaigns-helping-people-to-reach-their-educational-goals/
+- Fokofpolisiekar Selfmedikasie: campaign appeal video thumbnail and embedded YouTube video from Music In Africa coverage; campaign reached R500,000 in nine days and later exceeded R1m. https://musicinafrica.net/node/16730
+Platform support section now includes Kickstarter, Indiegogo, Seed&Spark, GoGetFunding, Thundafund, GoFundMe and IFundWomen. IFundWomen is listed as a supported platform only; no IFundWomen campaigns were added to the portfolio. Platform icons use favicon image service links.
+
+IMPORTANT EDITORIAL NOTE: Do not describe any of these public campaigns as BackerSpring Growth client work unless the team actually managed them. The portfolio presents public campaign examples and learning points, while BackerSpring's service copy invites individuals, families, founders and organizations to enquire about campaign support.
