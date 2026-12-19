@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "backerspring-growth-website",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-19",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "d1_databases": [ { "binding": "DB", "database_name": "backerspring-enquiries", "database_id": "REPLACE_WITH_D1_DATABASE_ID" } ]
+}

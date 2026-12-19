@@ -1,0 +1,7 @@
+document.addEventListener('DOMContentLoaded',()=>{
+ const year=document.querySelector('[data-year]'); if(year) year.textContent=new Date().getFullYear();
+ const toggle=document.querySelector('.mobile-toggle'), menu=document.querySelector('.mobile-menu');
+ if(toggle&&menu) toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));menu.classList.toggle('open',!open);});
+ const form=document.querySelector('#quote-form');
+ if(form){form.addEventListener('submit',async e=>{e.preventDefault();const status=document.querySelector('#form-status');const btn=form.querySelector('button[type="submit"]');const data=Object.fromEntries(new FormData(form).entries());data.services=[...form.querySelectorAll('input[name="services"]:checked')].map(x=>x.value);if(!data.services.length){status.textContent='Please select at least one service.';return;}btn.disabled=true;status.textContent='Sending your enquiry…';try{const res=await fetch('/api/enquiries',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const result=await res.json();if(!res.ok)throw new Error(result.error||'Unable to submit your enquiry.');form.reset();status.textContent='Thank you. Your enquiry has been received. Our team will review it and get back to you.';}catch(err){status.textContent=err.message||'Something went wrong. Please try again.';}finally{btn.disabled=false;}});}
+});

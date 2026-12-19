@@ -1,0 +1,21 @@
+BACKERSPRING GROWTH — SEO LAUNCH CHECKLIST
+
+Included in this package:
+- Unique, keyword-focused title and meta description on every page
+- Canonical URLs
+- Open Graph and Twitter sharing metadata
+- Homepage Organization, WebSite and ProfessionalService structured data
+- XML sitemap.xml and robots.txt
+- Descriptive fallback alt text for images missing alt attributes
+
+Important:
+1. SEO improvements do not guarantee first-page or top Google rankings. Rankings depend on competition, site quality, authority, useful original content, links, user experience and time.
+2. Before launch, confirm the domain is live over HTTPS and these URLs work:
+   https://backerspringgrowth.com/robots.txt
+   https://backerspringgrowth.com/sitemap.xml
+3. Submit https://backerspringgrowth.com/sitemap.xml in Google Search Console and Bing Webmaster Tools.
+4. Verify ownership of the domain in Google Search Console.
+5. Add genuine team details, service areas, contact information and original project examples. Do not claim third-party campaigns as BackerSpring client work.
+6. The contact form must be connected to a working form backend/email delivery service and tested before launch.
+7. Use real, compressed campaign/team imagery with descriptive alt text. Avoid keyword stuffing.
+8. Build useful pages and articles only when there is real expertise to share; a blog is not required for SEO.
