@@ -1,0 +1,29 @@
+BACKERSPRING GROWTH WEBSITE REVISION NOTES
+Date: 19 December 2026
+
+Portfolio research
+- Expanded the portfolio to 40 entries across Kickstarter, Indiegogo, Seed&Spark, GoGetFunding, Thundafund and GoFundMe.
+- Included varied project areas: technology, product design, games, film, documentary, education, fashion, music, community development, public space, family support and animal welfare.
+- Added an explanatory project summary, practical creator takeaway, result label and source link to each entry.
+- Funding outcomes are stated only where a public source surfaced a figure or a clear funded/green-lit status. Live fundraising totals are identified as time-sensitive.
+- These examples are independent public campaigns and are not BackerSpring Growth client campaigns.
+
+Important visual limitation
+- Only two cards currently use campaign-specific image URLs verified from the earlier website package (Peak Design Roller Pro and Flow Hive).
+- The remaining cards use a branded typographic artwork tile. These are not original campaign images and must not be presented as such.
+- Before the website is described as fully final, replace these tiles with the original campaign image/video thumbnails, using assets from the original campaign pages or approved press kits. This is necessary to satisfy the original request for real campaign visuals.
+
+Important link limitation
+- Some entries link to an official platform or organizer case-study page rather than a unique campaign page because the original page URL was not confirmed in the available research. This is stated in the portfolio introduction and source notes.
+- Recheck each destination before publishing, especially GoGetFunding case-study links and the Thundafund campaign archive links.
+
+Site copy
+- About Us now identifies all six platforms supported.
+- Homepage now includes FAQs.
+- Existing Services, How We Work and Contact copy retained and checked for consistency with custom quoting and separate advertising spend.
+- Contact email remains hello@backerspringgrowth.com with mailto links.
+- Existing Worker, D1 schema, admin page, brand assets and Cloudflare configuration files preserved.
+
+Deployment note
+- This is a website source package. It has not been deployed to the user's Cloudflare Worker from this environment.
+- Email notification delivery, live enquiry submission and admin login must still be tested in the deployed Cloudflare environment.
