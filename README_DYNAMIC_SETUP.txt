@@ -29,3 +29,19 @@ SECURITY NOTES
 - Admin dashboard currently supports viewing up to 200 enquiries; no editing/deleting or CSV export yet.
 
 The current code is a foundation and needs deployment configuration and live testing before it is production-ready.
+
+
+RESEND BRANDED EMAIL UPDATE
+---------------------------
+The Worker now sends two branded HTML emails after an enquiry is successfully saved to D1:
+1. A structured enquiry notification to ENQUIRY_TO (defaults to hello@backerspringgrowth.com), with the visitor's email as reply-to.
+2. A confirmation email to the visitor, thanking them and explaining that the team will review their enquiry and respond shortly.
+
+Cloudflare Production variables/secrets required:
+- RESEND_API_KEY: Secret containing the Resend API key.
+- EMAIL_FROM: BackerSpring Growth <enquiries@notify.backerspringgrowth.com> (Text variable; this sender must belong to the verified Resend sending domain).
+- ENQUIRY_TO: hello@backerspringgrowth.com (Text variable; existing value should be retained).
+
+The branded emails use the hosted logo at https://backerspringgrowth.com/assets/backerspring-horizontal-logo.png and a green, cream and orange palette. Email sending failures are logged separately; the enquiry remains saved in D1.
+
+Deployment: replace the Worker source in the existing GitHub repository with this updated worker.js, commit and push, then confirm the Cloudflare Worker deployment succeeds. Do not replace the existing D1 database, database ID, ADMIN_PASSWORD, SESSION_SECRET, or DNS records.
